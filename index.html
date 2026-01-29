@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio - Roo</title>
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="./components/header.css" />
+    <link rel="stylesheet" href="./components/footer.css" />
+    <link rel="stylesheet" href="./pages/index.css" />
+    <link rel="stylesheet" href="./pages/servicios.css" />
+
+</head>
+
+<body>
+
+    <!-- HEADER dinámico -->
+    <div class="header"></div>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">Hola, soy <span class="accent">Roo</span></h1>
+                <p class="hero-text">
+                    Desarrolladora web en formación — diseño experiencias digitales simples, limpias y funcionales.
+                </p>
+                <a href="./contacto.html" class="hero-btn">Contactarme</a>
+            </div>
+
+            <div class="hero-img-container">
+                <img class="hero-img" alt="hero image" />
+            </div>
+        </section>
+        
+    <!-- SERVICIOS HOME -->
+<section class="servicios servicios-home">
+  <h2 class="servicios-title">Mis servicios</h2>
+
+  <div class="servicios-grid">
+    <!-- Cards desde index.js -->
+  </div>
+</section>
+    </main>
+
+    <!-- CONTACTO HOME -->
+<section class="contacto contacto-home">
+  <h2 class="contacto-title">Hablemos</h2>
+  <p class="contacto-text">
+    Si tenés una idea, un proyecto o simplemente querés consultarme algo,
+    escribime y te respondo a la brevedad.
+  </p>
+
+  <form class="contacto-form">
+    <input type="text" name="name" placeholder="Nombre" required />
+    <input type="email" name="email" placeholder="Email" required />
+    <textarea name="message" placeholder="Mensaje" rows="4" required></textarea>
+
+    <button type="submit">Enviar mensaje</button>
+  </form>
+</section>
+
+
+    <!-- FOOTER dinámico -->
+    <div class="footer"></div>
+
+    <!-- Scripts con defer -->
+    <script src="./components/header.js" defer></script>
+    <script src="./components/footer.js" defer></script>
+    <script src="./pages/index.js" defer></script>
+</body>
+</html>

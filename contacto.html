@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto - Roo</title>
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="./components/header.css" />
+  <link rel="stylesheet" href="./components/footer.css" />
+  <link rel="stylesheet" href="./pages/contacto.css" />
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <div class="header"></div>
+
+  <main>
+
+    <section class="contacto">
+      <h1>Contacto</h1>
+
+      <form class="contacto-form">
+        <label>
+          Nombre
+          <input type="text" name="name" required />
+        </label>
+
+        <label>
+          Email
+          <input type="email" name="email" required />
+        </label>
+
+        <label>
+          Mensaje
+          <textarea name="message" required></textarea>
+        </label>
+
+        <button type="submit">Enviar</button>
+      </form>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <div class="footer"></div>
+
+  <!-- Scripts -->
+  <script src="./components/header.js" defer></script>
+  <script src="./components/footer.js" defer></script>
+  <script src="./pages/contacto.js" defer></script>
+
+</body>
+</html>
